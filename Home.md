@@ -2,14 +2,14 @@
 1. <a href="#purpose">What Is reactjrx For?</a>
 1. <a href="#problem">What Problem Does reactjrx Solve?</a>
 
-## What Is Hystrix?
+## What Is reactjrx?
 
 todo
 
-## What Is Hystrix For?
+## What Is reactjrx For?
 
 todo
 
-## What Problem Does Hystrix Solve?
+## What Problem Does reactjrx Solve?
 
 todo
